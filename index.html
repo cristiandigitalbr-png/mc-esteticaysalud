@@ -362,10 +362,9 @@
   /* FORMULARIO */
   .contacto { padding: 100px 40px; background: var(--blanco); }
   .contacto-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 56px;
-    max-width: 1000px;
+    display: flex;
+    justify-content: center;
+    max-width: 600px;
     margin: 52px auto 0;
   }
   .contacto-info-text p {
@@ -577,7 +576,7 @@
       <div class="section-divider"></div>
       <p>Brindo una atención profesional, cercana y confiable desde mi centro en Beccar, provincia de Buenos Aires, un espacio pensado para tu comodidad y bienestar.</p>
       <p>Mi compromiso es acompañarte en cada paso de tu proceso, con tratamientos personalizados que respeten tu naturalidad y potencien tu mejor versión.</p>
-      <a href="https://wa.me/5491132052926" target="_blank" class="btn-primary" style="margin-top:8px;">Escribime por WhatsApp</a>
+      <a href="https://wa.me/5491132052926" target="_blank" class="btn-primary" style="margin-top:8px; display:block; width:fit-content; margin-left:auto; margin-right:auto;">Escribime por WhatsApp</a>
     </div>
   </div>
 </section>
@@ -625,13 +624,7 @@
         </div>
       </div>
 
-      <form action="https://formspree.io/f/TU_FORM_ID" method="POST">
-        <input type="text" name="nombre" placeholder="Nombre y apellido" required>
-        <input type="tel" name="telefono" placeholder="Teléfono" required>
-        <input type="email" name="email" placeholder="Email">
-        <textarea name="mensaje" placeholder="¿En qué tratamiento estás interesada/o?" required></textarea>
-        <button type="submit">Enviar consulta</button>
-      </form>
+
     </div>
   </div>
 </section>
