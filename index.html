@@ -319,10 +319,10 @@
   /* HORARIOS Y UBICACIÓN */
   .info-practica { padding: 100px 40px; background: var(--rosa-fondo); }
   .info-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 40px;
-    margin-top: 52px;
+    display: flex;
+    justify-content: center;
+    max-width: 480px;
+    margin: 52px auto 0;
   }
   .info-card {
     background: var(--blanco);
@@ -566,9 +566,7 @@
         <div class="info-row"><span>Sábados</span><strong>10:00 a 13:00 hs</strong></div>
         <div class="info-row"><span>Dirección</span><strong>French 1586, Beccar</strong></div>
       </div>
-      <div class="mapa-wrap">
-        <iframe src="https://maps.google.com/maps?q=French%201586%2C%20Beccar%2C%20Buenos%20Aires&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-      </div>
+
     </div>
   </div>
 </section>
